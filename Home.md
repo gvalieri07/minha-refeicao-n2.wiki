@@ -27,8 +27,8 @@ Projeto da disciplina **Projeto de Software** — Universidade Presbiteriana Mac
 - Diagrama de Classes de Domínio _(link da página da N1)_
 
 ### N2
-- [[Diagramas de Sequência|N2-Diagramas-de-Sequencia]]
-- [[Diagrama de Classes de Projeto|N2-Diagrama-de-Classes-de-Projeto]]
-- [[Implementação e Mapeamento UML → Java|N2-Implementacao]]
+- [[Diagramas de Sequência|N2‐Diagramas‐de‐Sequencia]]
+- [[Diagrama de Classes de Projeto|N2‐Diagrama‐de‐Classes‐de‐Projeto]]
+- [[Implementação e Mapeamento UML → Java|N2‐Implementacao]]
 
 Código-fonte e instruções de compilação: [README do repositório](https://github.com/gvalieri07/minha-refeicao-n2#readme).
