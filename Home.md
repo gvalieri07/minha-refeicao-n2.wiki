@@ -23,8 +23,9 @@ Projeto da disciplina **Projeto de Software** — Universidade Presbiteriana Mac
 ## Entregas
 
 ### N1
-- Storyboard com protótipo de telas _(link da página da N1)_
-- Diagrama de Classes de Domínio _(link da página da N1)_
+Repositório da N1: [gvalieri07/servicoassinaturamarmitas-minharefeicao-GabrieleEnzo](https://github.com/gvalieri07/servicoassinaturamarmitas-minharefeicao-GabrieleEnzo)
+- Protótipo (sequência de telas) e classes candidatas — [protótipo no Figma](https://www.figma.com/make/oHlOanAmn6In1dbohiY7C5/Minha-Refei%C3%A7%C3%A3o---App-de-Marmitas?t=ONGFybpxDoXELOW5-20&fullscreen=1) · [vídeo explicativo](https://youtu.be/PXIiA1WybWY)
+- Especificação do Modelo de Domínio — [README do repositório da N1](https://github.com/gvalieri07/servicoassinaturamarmitas-minharefeicao-GabrieleEnzo#readme)
 
 ### N2
 - [[Diagramas de Sequência|N2‐Diagramas‐de‐Sequencia]]
