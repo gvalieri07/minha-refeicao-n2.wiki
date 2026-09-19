@@ -9,7 +9,7 @@ Projeto da disciplina **Projeto de Software** — Universidade Presbiteriana Mac
 
 | Integrante | RA |
 |---|---|
-| Gabriel Valieri dos Santos | _(preencher)_ |
+| Gabriel Valieri dos Santos | 10736421 |
 | Enzo Bueno Nichimura | 10737959 |
 
 ## Entregas
